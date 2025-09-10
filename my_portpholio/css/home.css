@@ -1,0 +1,42 @@
+/* home.css */
+.home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  min-height: 90vh;
+}
+
+.home-img img {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  border: 5px solid #ff9800;
+}
+
+.home-content {
+  max-width: 500px;
+  text-align: left;
+}
+
+.home-content h1 span {
+  color: #ff9800;
+}
+
+.typing-text span {
+  color: #ff9800;
+}
+
+.social-icons {
+  margin: 20px 0;
+}
+
+.social-icons a {
+  font-size: 20px;
+  margin-right: 10px;
+  color: #111;
+}
+
+.social-icons a:hover {
+  color: #ff9800;
+}

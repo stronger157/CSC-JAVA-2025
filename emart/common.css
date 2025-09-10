@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+        font-family: "Poppins", sans-serif;
+        font-weight: 900;
+       
+      
+}
+
+.wrapper {
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+.arrange-left {
+    float: left;
+}
+
+.wid-25 {
+    width: 25%;
+}
+
+.wid-50 {
+    width: 50%;
+}
+
+.wid {
+    width: 25%;
+}
+
+.common-btn {
+
+    height: 40px;
+    border: 1px solid #ddd;
+    border-radius: 0;
+    text-align: center;
+    background-color: #fff;
+    min-width: 50px;
+    color: #D19c97;
+}
